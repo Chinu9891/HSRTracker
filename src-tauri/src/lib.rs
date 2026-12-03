@@ -9,6 +9,8 @@ use tokio::sync::mpsc::Sender;
 
 mod frame_capture;
 mod ocr_engine;
+mod wish_tracker;
+mod db;
 
 #[tauri::command]
 async fn start_capture(

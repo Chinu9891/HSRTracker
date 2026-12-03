@@ -1,4 +1,4 @@
-use windows::{Graphics::Imaging::{BitmapPixelFormat, SoftwareBitmap}, Security::Cryptography::CryptographicBuffer};
+use windows::{Graphics::Imaging::{BitmapPixelFormat, SoftwareBitmap}, Media::Ocr::OcrEngine, Security::Cryptography::CryptographicBuffer};
 
 
 pub struct RawFrame {
@@ -14,6 +14,7 @@ fn create_softwarebitmap(frame: RawFrame) -> windows::core::Result<SoftwareBitma
 }
 
 pub async fn ocr_handler() -> Result<(), ()> {
-
+    let engine = OcrEngine::TryCreateFromUserProfileLanguages();
+    
     Ok(())
 }
