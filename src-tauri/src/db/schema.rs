@@ -1,6 +1,14 @@
 // @generated automatically by Diesel CLI.
 
 diesel::table! {
+    current_resource_version (id) {
+        id -> Integer,
+        version -> Text,
+        timestamp -> BigInt,
+    }
+}
+
+diesel::table! {
     items (id) {
         id -> Text,
         name -> Text,
@@ -20,4 +28,4 @@ diesel::table! {
 
 diesel::joinable!(pulls -> items (item_id));
 
-diesel::allow_tables_to_appear_in_same_query!(items, pulls,);
+diesel::allow_tables_to_appear_in_same_query!(current_resource_version, items, pulls,);

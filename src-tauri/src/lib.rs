@@ -11,6 +11,7 @@ mod frame_capture;
 mod ocr_engine;
 mod wish_tracker;
 mod db;
+mod catalogue_updater;
 
 #[tauri::command]
 async fn start_capture(

@@ -9,8 +9,8 @@ Cargo.lock
 
 
 .diesel_lock
-/src-tauri/*.db
-/src-tauri/*.db-journal
-/src-tauri/*.db-wal
-/src-tauri/*.db-shm
+*.db
+*.db-journal
+*.db-wal
+*.db-shm
 .env

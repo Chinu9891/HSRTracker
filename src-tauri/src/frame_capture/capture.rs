@@ -1,5 +1,5 @@
 use image::{ImageBuffer, RgbaImage};
-use log::{error, info, warn};
+use log::{error};
 use serde::{Serialize};
 use std::sync::atomic::AtomicI32;
 use tokio::sync::mpsc::Receiver;
